@@ -1,0 +1,5 @@
+pyTelegramBotAPI==4.12.0
+APScheduler
+pytz
+tzlocal
+python-dotenv==1.0.0
